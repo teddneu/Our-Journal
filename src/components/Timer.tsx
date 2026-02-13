@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 
 interface TimerProps {
   startDate: string;
@@ -18,6 +18,9 @@ export function Timer({ startDate }: TimerProps) {
       const start = new Date(startDate).getTime();
       const now = new Date().getTime();
       const diff = now - start;
+
+      // Xử lý trường hợp ngày hiện tại chưa tới ngày startDate
+      if (diff < 0) return; 
 
       setTime({
         days: Math.floor(diff / (1000 * 60 * 60 * 24)),
@@ -38,7 +41,7 @@ export function Timer({ startDate }: TimerProps) {
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: 0.7, duration: 0.8 }}
-      className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 shadow-lg relative overflow-hidden"
+      className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 shadow-lg relative overflow-hidden my-8"
     >
       {/* Animated gradient background */}
       <motion.div

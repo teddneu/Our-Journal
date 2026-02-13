@@ -17,25 +17,25 @@ const memories = [
     id: 1, 
     title: 'Tin nhắn đầu tiên', 
     date: 'Tháng 11, 2025',
-    image: '/images/fm2.jpg' // Add your photo URL or imported image here
+    image: './images/fm2.jpg' // Add your photo URL or imported image here
   },
   { 
     id: 2, 
     title: 'How I bắt chuyện', 
     date: 'Tháng 12, 2025',
-    image: '/images/fm1.jpg' // Add your photo URL or imported image here
+    image: './images/fm1.jpg' // Add your photo URL or imported image here
   },
   { 
     id: 3, 
     title: 'Buổi đi chơi đầu tiên', 
     date: 'Tháng 1, 2026',
-    image: '/images/ptb3.jpg' // Add your photo URL or imported image here
+    image: './images/ptb3.jpg' // Add your photo URL or imported image here
   },
   { 
     id: 4, 
     title: 'My very first', 
-    date: 'Tháng 12, 2025',
-    image: '/images/gift3.jpg' // Add your photo URL or imported image here
+    date: 'Tháng 1, 2026',
+    image: './images/gift3.jpg' // Add your photo URL or imported image here
   },
 ];
 
